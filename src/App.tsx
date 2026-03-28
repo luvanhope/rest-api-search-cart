@@ -27,7 +27,10 @@ function deletefromCart(cardsData: apiArray){
   return (
     <>
     <Routes>
-    <Route path='/' cartCount={cart.length} element={<HomePage cart={cart} addToCart={addToCart} />} />
+<Route
+  path="/"
+  element={<HomePage cart={cart} addToCart={addToCart} cartCount={cart.length} />}
+/>
     <Route path='/cart' element={<CartPages deletefromCart={deletefromCart} cart={cart} />}/>
     </Routes>
       
