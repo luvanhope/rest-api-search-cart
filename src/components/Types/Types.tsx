@@ -16,5 +16,5 @@ export type CardsProps = {
 export type apiArray ={
   id: number,
   userId: number,
-  title: string
+  title: string;
 }

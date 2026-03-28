@@ -1,6 +1,8 @@
 import "./Korzina.css"
 import { dataType } from "../Types/Types";
 import { CartProps } from "../Types/Types";
+
+
 const Korzina = ({cart, deletefromCart}: CartProps) => {
   return (
     <>

@@ -1,15 +1,13 @@
 import Navbar from '../components/Navbar/Navbar'
 import Cards from '../components/Cards/Cards'
-type dataType = {
- userId: number,
- id: number,
- title: string
-}
-type CardsProps = {
+
+import { dataType } from '../components/Types/Types'
+interface HomePageProps {
   cart: dataType[]
   addToCart: (item: dataType) => void
 }
-const HomePage = ({cart, addToCart, }: CardsProps) => {
+
+const HomePage = ({cart, addToCart, }: HomePageProps) => {
 
   return (
     <div>

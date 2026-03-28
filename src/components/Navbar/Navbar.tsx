@@ -1,7 +1,13 @@
 import { NavLink } from 'react-router-dom'
 import "./Navbar.css" 
+import { dataType } from '../Types/Types'
 
-const Navbar = ({cartCount}) => {
+interface NavbarProps {
+  cartCount: number
+  cart?: dataType[] // если будешь использовать список товаров
+}
+
+const Navbar = ({cartCount}: NavbarProps) => {
   return (
     <>
       <div className="navbar">
