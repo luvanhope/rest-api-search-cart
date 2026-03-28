@@ -1,0 +1,18 @@
+.navbar{
+ padding: 40px 200px;
+ background-color: rgb(208, 208, 253);
+ position: fixed ;
+ min-width: 100%;
+ 
+
+}
+.navbar__wrapper{
+    display: flex;
+    justify-content: space-between;
+}
+.navbar__ul{
+    display: flex;
+    gap: 50px;
+    font-size: 18px;
+    font-weight: 600;
+}
